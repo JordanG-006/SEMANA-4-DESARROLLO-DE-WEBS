@@ -1,0 +1,184 @@
+/* ===== Variables ===== */
+:root {
+    --cesped-oscuro: #14532d;
+    --cesped: #2f8f46;
+    --amarillo: #f5c518;
+    --amarillo-oscuro: #dcae0c;
+    --fondo-suave: #f1f6f2;
+    --texto: #1c2a21;
+}
+
+/* ===== Base ===== */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    font-family: "Nunito Sans", system-ui, sans-serif;
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3, .marca {
+    font-family: "Barlow Condensed", system-ui, sans-serif;
+    font-weight: 700;
+    color: var(--cesped-oscuro);
+}
+
+/* ===== Menú ===== */
+.barra-principal {
+    background: var(--cesped-oscuro);
+}
+
+.marca {
+    color: #fff !important;
+    font-size: 1.5rem;
+    letter-spacing: .5px;
+}
+
+.barra-principal .nav-link {
+    color: #e3efe6;
+}
+
+.barra-principal .nav-link:hover,
+.barra-principal .nav-link:focus {
+    color: var(--amarillo);
+}
+
+/* ===== Inicio ===== */
+.hero {
+    background: linear-gradient(rgba(20, 83, 45, .85), rgba(20, 83, 45, .85)),
+                url("cancha.jpeg") center / cover;
+    color: #fff;
+    padding: 11rem 0 7rem;
+}
+
+.hero-titulo {
+    color: #fff;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitulo {
+    max-width: 38rem;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--amarillo);
+}
+
+.hero-texto {
+    max-width: 40rem;
+    margin-bottom: 2rem;
+}
+
+/* ===== Botones ===== */
+.btn-acento {
+    background: var(--amarillo);
+    border-color: var(--amarillo);
+    color: var(--cesped-oscuro);
+    font-weight: 700;
+}
+
+.btn-acento:hover,
+.btn-acento:focus {
+    background: var(--amarillo-oscuro);
+    border-color: var(--amarillo-oscuro);
+    color: var(--cesped-oscuro);
+}
+
+/* ===== Secciones ===== */
+.seccion {
+    padding: 5rem 0;
+}
+
+.seccion-alterna {
+    background: var(--fondo-suave);
+}
+
+.titulo-seccion {
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.imagen-redondeada {
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(20, 83, 45, .25);
+}
+
+/* ===== Tarjetas de servicios ===== */
+.tarjeta {
+    border: 0;
+    border-top: 5px solid var(--cesped);
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(20, 83, 45, .12);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(20, 83, 45, .2);
+}
+
+.tarjeta .card-title {
+    font-family: "Barlow Condensed", system-ui, sans-serif;
+    font-size: 1.5rem;
+    color: var(--cesped-oscuro);
+}
+
+/* ===== Video ===== */
+.video {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(20, 83, 45, .25);
+}
+
+/* ===== Formulario ===== */
+.formulario {
+    background: var(--fondo-suave);
+    border: 1px solid #d3e2d7;
+    border-radius: 12px;
+}
+
+.form-control:focus {
+    border-color: var(--cesped);
+    box-shadow: 0 0 0 .2rem rgba(47, 143, 70, .25);
+}
+
+/* ===== Información adicional y pie ===== */
+.info-adicional {
+    background: var(--amarillo);
+    color: var(--cesped-oscuro);
+}
+
+.info-adicional h3 {
+    color: var(--cesped-oscuro);
+}
+
+.pie {
+    background: var(--cesped-oscuro);
+    color: #e3efe6;
+}
+
+/* ===== Media query: pantallas pequeñas ===== */
+@media (max-width: 576px) {
+    .hero {
+        padding: 8rem 0 4rem;
+    }
+
+    .hero-titulo {
+        font-size: 2.3rem;
+    }
+
+    .hero-subtitulo {
+        font-size: 1.15rem;
+    }
+
+    .seccion {
+        padding: 3rem 0;
+    }
+
+    .titulo-seccion {
+        font-size: 2rem;
+    }
+}

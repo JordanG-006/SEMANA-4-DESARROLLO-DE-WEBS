@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reservas de Canchas Deportivas</title>
+
+    <!-- Bootstrap 5 por CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Estilos personalizados -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ENCABEZADO Y MENÚ RESPONSIVO -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark barra-principal fixed-top">
+            <div class="container">
+                <a class="navbar-brand marca" href="#inicio">Reservas de Canchas</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                        aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="hero text-center">
+            <div class="container">
+                <h1 class="hero-titulo">Sistema de Reservas de Canchas Deportivas</h1>
+                <p class="hero-subtitulo mx-auto">Reserva tu cancha desde el celular, sin llamar ni hacer fila.</p>
+                <p class="hero-texto mx-auto">Bienvenido a nuestro sistema de reservas. Aquí puedes ver qué canchas están libres, escoger el horario que te sirve y dejar apartado tu partido en pocos minutos.</p>
+                <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                    <a href="#contacto" class="btn btn-acento btn-lg">Reservar ahora</a>
+                    <a href="#servicios" class="btn btn-outline-light btn-lg">Ver servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="seccion">
+            <div class="container">
+                <h2 class="titulo-seccion text-center">Quiénes Somos</h2>
+                <article class="row align-items-center g-4 g-lg-5">
+                    <div class="col-12 col-lg-6">
+                        <p>Somos un proyecto que nació porque reservar una cancha casi siempre es un lío. Toca llamar varias veces, nadie contesta o te dicen que ya está ocupada cuando llegas con todo el equipo. Por eso pensamos en un sistema web donde los dueños de canchas sintéticas puedan publicar sus horarios y los jugadores puedan reservar directamente desde la página.</p>
+                        <p>La idea es que el cliente vea en tiempo real qué horas están libres, separe su turno y reciba la confirmación al momento. Al dueño de la cancha también le ayuda, porque puede llevar el control de las reservas, los pagos y los clientes frecuentes sin usar un cuaderno. Empezamos con canchas de fútbol 5 y fútbol 7, pero más adelante queremos sumar canchas de vóley e índor. Nuestro objetivo es que organizar un partido con los amigos sea igual de fácil que mandar un mensaje.</p>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <img src="cancha.jpeg" class="img-fluid imagen-redondeada" alt="Cancha de fútbol vista desde arriba">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICIOS (tarjetas) -->
+        <section id="servicios" class="seccion seccion-alterna">
+            <div class="container">
+                <h2 class="titulo-seccion text-center">Servicios</h2>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card tarjeta h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Reserva de canchas</h3>
+                                <p class="card-text">Reserva canchas de fútbol 5 y fútbol 7 en pocos pasos.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card tarjeta h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Horarios disponibles</h3>
+                                <p class="card-text">Consulta qué horas están libres antes de armar tu partido.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card tarjeta h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Pago en línea o en el local</h3>
+                                <p class="card-text">Paga desde la página o directamente en la cancha, como prefieras.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <article class="card tarjeta h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Campeonatos entre equipos</h3>
+                                <p class="card-text">Organizamos campeonatos para que tu equipo compita con otros.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-12 col-lg-6">
+                        <article class="card tarjeta h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Historial de reservas</h3>
+                                <p class="card-text">Cada cliente puede revisar todas sus reservas anteriores.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <h3 class="text-center mt-5 mb-3">Video</h3>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8">
+                        <div class="ratio ratio-16x9 video">
+                            <iframe src="https://www.youtube.com/embed/_UKAVnsfDrU" title="Video sobre reserva de canchas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion">
+            <div class="container">
+                <h2 class="titulo-seccion text-center">Contacto</h2>
+                <div class="row g-5">
+
+                    <div class="col-12 col-lg-7">
+                        <form class="formulario p-3 p-md-4" action="#" method="post">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" name="correo" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="asunto" class="form-label">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" name="asunto" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-acento w-100">Enviar mensaje</button>
+                        </form>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <p><strong>Correo:</strong> reservas.canchas@gmail.com</p>
+                        <p><strong>Teléfono:</strong> 099 123 4567</p>
+                        <p><strong>Dirección:</strong> Av. Alberto Zambrano y calle 9 de Octubre, Puyo, Pastaza</p>
+                        <div class="d-grid gap-3 mt-4">
+                            <a href="mailto:reservas.canchas@gmail.com" class="btn btn-outline-dark">Enviar un correo</a>
+                            <a href="tel:+593991234567" class="btn btn-outline-dark">Llamar por teléfono</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Alberto+Zambrano+y+9+de+Octubre,+Puyo,+Pastaza" target="_blank" rel="noopener" class="btn btn-outline-dark">Ver ubicación en el mapa</a>
+                        </div>
+                        <p class="mt-4 mb-2"><strong>Redes sociales:</strong></p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener" class="btn btn-acento">Facebook</a>
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener" class="btn btn-acento">Instagram</a>
+                            <a href="https://www.tiktok.com" target="_blank" rel="noopener" class="btn btn-acento">TikTok</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <aside class="info-adicional py-4">
+        <div class="container text-center">
+            <h3 class="h5">Información adicional</h3>
+            <p class="mb-1">Horario de atención: lunes a domingo de 08:00 a 22:00.</p>
+            <p class="mb-0">Promoción: si reservas 4 partidos en el mes, el quinto es gratis.</p>
+        </div>
+    </aside>
+
+    <footer class="pie text-center py-4">
+        <p class="mb-0">Desarrollado por Jordan Guerrero | Desarrollo de Aplicaciones Web | 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
